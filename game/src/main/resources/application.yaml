@@ -1,0 +1,25 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /game
+
+spring:
+  application:
+  name: game
+
+  datasource:
+    url: jdbc:mysql://root:jfTSrMWYBojiXDTlqVhqyykzaBkYcdfT@trolley.proxy.rlwy.net:38096/guessnum
+    username: root
+    password: jfTSrMWYBojiXDTlqVhqyykzaBkYcdfT
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    database-platform: org.hibernate.dialect.MySQLDialect
+
+jwt:
+  signerKey: f4257e12ffe887aea06b0a18319bbe23e9ad8bb37ccd5ae925d9c7be5da0812937492ad89822bf05d3bbfdcdefdb007b4b0646c83524f3bd14d89b9e42944d84
+  valid-duration: 3600 # in second
+  refreshable-duration: 36000 # in seconds
